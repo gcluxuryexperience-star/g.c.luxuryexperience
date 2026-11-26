@@ -1,0 +1,8 @@
+{
+  "name": "Remix G.C. Sound \u0026 Events — Ενοικίαση Ήχου \u0026 Φωτισμού",
+  "description": "Ενοικίαση επαγγελματικού ηχητικού εξοπλισμού, φωτισμού και DJ gear με παράδοση και εγκατάσταση σε όλη την Αθήνα.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
